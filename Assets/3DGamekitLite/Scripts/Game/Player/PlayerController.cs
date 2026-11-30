@@ -530,7 +530,7 @@ namespace Gamekit3D
         {
             meleeWeapon.BeginAttack(throwing != 0);
             m_InAttack = true;
-            ellenAudio.MeleeAudioPlay(throwing);
+            ellenAudio.MeleeAudioPlay(throwing, meleeWeapon.attackAudio);
         }
 //Melee Attack thingy 
         // This is called by an animation event when Ellen finishes swinging her staff.

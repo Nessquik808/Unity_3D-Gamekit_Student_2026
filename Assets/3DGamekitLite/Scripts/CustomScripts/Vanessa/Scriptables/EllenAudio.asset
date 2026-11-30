@@ -35,8 +35,8 @@ MonoBehaviour:
     Path: 
   meleeAttack:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 1146251076
+      Data2: 1175707279
+      Data3: 706124429
+      Data4: 1641796194
+    Path: event:/SFX/Player/Ply_Melee_Attack
