@@ -12036,8 +12036,8 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
       - m_Target: {fileID: 11400000, guid: af6bbc93e5c6ea041a00f4292f3f8c7f, type: 2}
-        m_TargetAssemblyTypeName: InteractableAudio, Assembly-CSharp
-        m_MethodName: BoxDestroyPlay
+        m_TargetAssemblyTypeName: InteractablesAudio, Assembly-CSharp
+        m_MethodName: PlayBoxDestroy
         m_Mode: 2
         m_Arguments:
           m_ObjectArgument: {fileID: 4811107106480998}
