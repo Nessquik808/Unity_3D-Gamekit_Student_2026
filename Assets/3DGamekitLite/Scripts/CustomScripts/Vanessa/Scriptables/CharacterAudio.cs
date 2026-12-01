@@ -1,6 +1,7 @@
 using UnityEngine;
 using FMODUnity;
 using FMODUnity;
+using UnityEngine.Serialization;
 
 [CreateAssetMenu(fileName = "CharacterAudio", menuName = "Scriptable Objects/CharacterAudio")]
 public class CharacterAudio : ScriptableObject
@@ -10,6 +11,6 @@ public class CharacterAudio : ScriptableObject
     public EventReference jumpEvent;
     public EventReference landEvent;
 
-    [Header("Attack sounds")] 
-    public EventReference meleeAttack; 
+    [FormerlySerializedAs("meleeAttack")] [Header("Attack sounds")] 
+    public EventReference meleeAttackEvent; 
 }

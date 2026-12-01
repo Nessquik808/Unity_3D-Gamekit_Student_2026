@@ -6,6 +6,7 @@ public class EllenAudio : MonoBehaviour
 {
 
     [SerializeField] private CharacterAudio ellenAudioData;
+    
     private EventInstance meleeInstance;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -23,7 +24,7 @@ public class EllenAudio : MonoBehaviour
     public void MeleeAudioPlay(int comboValue, GameObject meleeObj)
     {
         //Initializes the meleeInstance with reference to the MeleeAttack EventReference that is held by ellenAudioData 
-        meleeInstance = RuntimeManager.CreateInstance(ellenAudioData.meleeAttack);
+        meleeInstance = RuntimeManager.CreateInstance(ellenAudioData.meleeAttackEvent);
         
         //Attaches the newly created EventInstance to a unique GameObject that is received to the Methode 
         RuntimeManager.AttachInstanceToGameObject(meleeInstance, meleeObj);
@@ -38,6 +39,15 @@ public class EllenAudio : MonoBehaviour
         meleeInstance.release();
         meleeInstance.clearHandle();
         
-        Debug.Log("combo is:  " + comboValue);
+        //Debug.Log("combo is:  " + comboValue);
+    }
+    public void FootstepAudioPlay(string tag, GameObject footObj)
+    {
+        EventInstance eventInstance = RuntimeManager.CreateInstance(ellenAudioData.footstepEvent);
+        RuntimeManager.AttachInstanceToGameObject(eventInstance, footObj);
+        eventInstance.setParameterByNameWithLabel("SurfaceType", tag);
+        eventInstance.start();
+        eventInstance.release();
+        eventInstance.clearHandle();
     }
 }

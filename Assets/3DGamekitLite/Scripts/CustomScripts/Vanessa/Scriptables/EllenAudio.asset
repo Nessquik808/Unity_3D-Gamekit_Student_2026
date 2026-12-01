@@ -14,11 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CharacterAudio
   footstepEvent:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 1941088015
+      Data2: 1087682538
+      Data3: 2019500936
+      Data4: 942155999
+    Path: event:/SFX/Player/PLY_Footstep
   jumpEvent:
     Guid:
       Data1: 0
@@ -33,7 +33,7 @@ MonoBehaviour:
       Data3: 0
       Data4: 0
     Path: 
-  meleeAttack:
+  meleeAttackEvent:
     Guid:
       Data1: 1146251076
       Data2: 1175707279
